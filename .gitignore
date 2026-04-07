@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+App/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Encrypted user data (never commit personal vault data)
+*.enc
+darx_media_vault/
+darx_fake_media/
+temp_viewed/
+
+# Security logs (contain sensitive timestamps/events)
+security_log.txt
+darx_security_log.txt
+darx_login_attempts*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
