@@ -106,4 +106,4 @@ This project is provided as-is for educational and personal use.
 
 ## Author
 
-**DARX**
+**Abdullahusien Shallal (0b0d3)**
