@@ -2,6 +2,16 @@
 
 A desktop encrypted note-taking application with advanced security features, built with Python and CustomTkinter.
 
+## Screenshots
+
+| Dark Theme | Light Theme |
+|:---:|:---:|
+| ![Main Page - Dark](screenshots/main-page-dark.png) | ![Main Page - Light](screenshots/main-page-light.png) |
+
+| Login Security History |
+|:---:|
+| ![Login History](screenshots/login-history.png) |
+
 ## Features
 
 - **End-to-End Encryption** — All notes and media files are encrypted locally using Fernet (AES-128-CBC) with keys derived from your master password
@@ -60,8 +70,8 @@ fake_interface.py   — Decoy interface (opens on fake password login)
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/DARX-Secure-Notebook.git
-cd DARX-Secure-Notebook
+git clone https://github.com/0b0d3/Encrypted-Notebook.git
+cd Encrypted-Notebook
 
 # Create virtual environment
 python -m venv .venv
